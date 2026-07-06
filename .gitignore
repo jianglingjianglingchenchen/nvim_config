@@ -1,0 +1,28 @@
+tt.*
+.tests
+doc/tags
+debug
+.repro
+foo.*
+*.log
+data
+
+# macOS
+.DS_Store
+
+# Local/editor noise
+*.swp
+*.swo
+*.tmp
+*.bak
+Session.vim
+Sessionx.vim
+
+# Neovim local runtime artifacts
+nvim.log
+.luarc.json
+.lazy.lua
+
+# Test and coverage output
+coverage/
+.coverage
